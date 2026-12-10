@@ -1,0 +1,6 @@
+field,raw_value,allowed_value
+StageName,closed won,Closed Won
+StageName,won,Closed Won
+StageName,closedwon,Closed Won
+StageName,closed lost,Closed Lost
+StageName,lost,Closed Lost
